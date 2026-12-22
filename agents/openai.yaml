@@ -1,0 +1,4 @@
+interface:
+  display_name: Evaluar proyectos
+  short_description: Compara alternativas de cualquier proyecto, modela su caja y define cuándo invertir
+  default_prompt: Usa $evaluar-proyectos para elaborar el caso de negocio y un Excel editable a partir de los datos disponibles.
